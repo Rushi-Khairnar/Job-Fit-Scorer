@@ -56,6 +56,8 @@ Job-Fit-Scorer is an intelligent talent-to-role matching application. It helps u
 
 This project is configured to be automatically deployed to GitHub pages via GitHub Actions. Whenever you push to the `main` or `master` branch, the `.github/workflows/deploy.yml` workflow will build and deploy the application.
 
+
 - **Live URL:** [https://rushi-khairnar.github.io/Job-Fit-Scorer/](https://rushi-khairnar.github.io/Job-Fit-Scorer/)
+
 
 Make sure your repository has GitHub Pages enabled (under Settings > Pages) and set to use GitHub Actions as the deployment source.
